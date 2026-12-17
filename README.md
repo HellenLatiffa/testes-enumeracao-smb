@@ -121,3 +121,10 @@ Resultado: Lista de compartilhamentos SMB exibida com sucesso
 2. **Bloqueio de conta e *rate limiting*:** Configurar bloqueio temporário, atraso progressivo ou limite de tentativas de login em FTP, HTTP e SMB para impedir força bruta e *password spraying*.
 3. **Restrição de enumeração SMB:** Desabilitar sessões nulas/anônimas e limitar a exposição das portas `139` e `445` apenas à rede interna confiável por meio de firewall.
 4. **Autenticação multifator (MFA) e atualização:** Habilitar MFA sempre que suportado e manter serviços/aplicações em versões seguras e isoladas fora da produção quando forem de laboratório.
+
+---
+
+## 6. Referências e Links do Laboratório
+- **Repositório do projeto:** `https://github.com/HellenLatiffa/testes-enumeracao-smb`
+- **Aplicação testada (ambiente local):** `http://192.168.56.101/dvwa/login.php`
+- **Ferramenta Medusa:** `https://www.foofus.net/goons/medusa/`
